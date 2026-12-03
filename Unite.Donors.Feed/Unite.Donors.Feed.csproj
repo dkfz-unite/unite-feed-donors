@@ -4,7 +4,7 @@
     <ImplicitUsings>enable</ImplicitUsings>
   </PropertyGroup>
   <ItemGroup>
-    <PackageReference Include="Unite.Data.Context" Version="12.10.20" />
+    <PackageReference Include="Unite.Data.Context" Version="12.11.0" />
   </ItemGroup>
   <ItemGroup>
     <!-- <ProjectReference Include="../../unite-data/Unite.Data.Context/Unite.Data.Context.csproj" /> -->
