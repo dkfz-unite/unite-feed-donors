@@ -70,12 +70,12 @@ Environment variables are in the [README](README.md); endpoints and models in
 `review=false` creates the submission task as `Prepared`. Replacing the
 provided studies and treatments while keeping omitted ones is correct (owner,
 2026-10-12). A general switch to "replace" semantics for all
-data except SM is under consideration (Jira UND-1075).
+data except SM is under consideration (Improvements and Ideas, dkfz-unite/unite-tracking#35).
 
 ### Projects and visibility
 
 Intended project assignment (owner, 2026-10-12; the current code does not
-implement it yet, Jira UND-1080, do not change it without that issue):
+implement it yet, dkfz-unite/unite-tracking#90, do not change it without that issue):
 
 - a new donor without projects goes to the default project `Other`;
 - given projects are existing ones, or new ones created **private**, and are
@@ -110,5 +110,5 @@ to `main`.
 
 ### Known issues
 
-Defects are tracked in the private Jira; see the shared
+Defects are tracked in the private `dkfz-unite/unite-tracking`; see the shared
 [Track defects](../unite-meta/AGENTS.md#track-defects).
