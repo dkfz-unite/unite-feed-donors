@@ -1,11 +1,11 @@
 <Project Sdk="Microsoft.NET.Sdk">
   <PropertyGroup>
-    <TargetFramework>net8.0</TargetFramework>
+    <TargetFramework>net11.0</TargetFramework>
     <ImplicitUsings>enable</ImplicitUsings>
   </PropertyGroup>
   <ItemGroup>
-    <PackageReference Include="Unite.Data.Context" Version="12.11.0" />
-    <PackageReference Include="Unite.Indices.Context" Version="13.12.1-dev.11" />
+    <PackageReference Include="Unite.Data.Context" Version="13.0.0" />
+    <PackageReference Include="Unite.Indices.Context" Version="14.0.0" />
   </ItemGroup>
   <ItemGroup>
     <!-- <ProjectReference Include="../../unite-data/Unite.Data.Context/Unite.Data.Context.csproj" /> -->
